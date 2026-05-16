@@ -7,7 +7,7 @@
 
   nixpkgs.config.allowUnfreePackages = ["claude-code"];
 
-  environment.sessionVariables.CLAUDE_CONFIG_DIR = "${config.users.users.primary.home}/.config/claude";
+  environment.variables.CLAUDE_CONFIG_DIR = "${config.users.users.primary.home}/.config/claude";
 
   persist.state.homeDirectories = [".config/claude"];
 }
