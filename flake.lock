@@ -106,6 +106,26 @@
         "type": "github"
       }
     },
+    "nix-darwin": {
+      "inputs": {
+        "nixpkgs": [
+          "nixpkgs"
+        ]
+      },
+      "locked": {
+        "lastModified": 1797128794,
+        "narHash": "sha256-amLPYDVKrfowdE02xQ+YUFSn2QRn4NUXAwZWQIaOyL4=",
+        "owner": "nix-darwin",
+        "repo": "nix-darwin",
+        "rev": "0f13334274c6c670d300fbe7d1fef7d806e43465",
+        "type": "github"
+      },
+      "original": {
+        "owner": "nix-darwin",
+        "repo": "nix-darwin",
+        "type": "github"
+      }
+    },
     "nixos-hardware": {
       "inputs": {
         "nixpkgs": [
@@ -180,6 +200,7 @@
         "hjem-rum": "hjem-rum",
         "impermanence": "impermanence",
         "nib": "nib",
+        "nix-darwin": "nix-darwin",
         "nixos-hardware": "nixos-hardware",
         "nixpkgs": "nixpkgs",
         "nixpkgs-citrix": "nixpkgs-citrix",
