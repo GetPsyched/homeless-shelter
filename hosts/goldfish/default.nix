@@ -1,5 +1,6 @@
 {
   config,
+  inputs,
   lib,
   pkgs,
   ...
@@ -26,6 +27,8 @@
       configurationName = config.networking.hostName;
       volumeID = config.networking.hostName;
     };
+
+    age.secrets.tailscale.file = lib.mkForce "${inputs.self}/secrets/tailscale-ephemeral.age";
 
     environment.systemPackages = [pkgs.gparted];
     users.users.primary.packages = [pkgs.wifi-qr];
