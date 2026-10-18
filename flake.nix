@@ -34,30 +34,7 @@
     };
     forAllSystems = lib.genAttrs (builtins.attrNames systems);
 
-    mkConfigurations = os: modules: let
-      filteredSystems = lib.filterAttrs (system: _: lib.hasSuffix "-${os}" system) systems;
-      systemBuilders = {
-        linux = nixpkgs.lib.nixosSystem;
-      };
-    in
-      lib.foldl' (accumulator: current:
-        accumulator
-        // lib.genAttrs filteredSystems.${current} (
-          hostName:
-            systemBuilders.${os} {
-              modules =
-                [
-                  {
-                    networking.hostName = hostName;
-                    nixpkgs.hostPlatform = current;
-                  }
-                  ./hosts/${hostName}
-                  ./modules
-                ]
-                ++ modules;
-              specialArgs = {inherit inputs;};
-            }
-        )) {} (lib.attrNames filteredSystems);
+    mkSystem = import ./lib/builders.nix {inherit inputs;};
   in {
     checks = forAllSystems (system:
       lib.listToAttrs (map (
@@ -65,7 +42,12 @@
         )
         systems.${system}));
 
-    nixosConfigurations = mkConfigurations "linux" [];
+    nixosConfigurations = builtins.mapAttrs mkSystem {
+      drone = {system = "riscv64-linux";};
+      goldfish = {};
+      piglin = {};
+      potato = {};
+    };
 
     overlays = import ./overlays {inherit inputs lib;};
 
