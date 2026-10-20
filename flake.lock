@@ -139,52 +139,40 @@
         "url": "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst"
       }
     },
-    "nixpkgs-citrix": {
+    "nixpkgs-patch-citrix": {
+      "flake": false,
       "locked": {
-        "lastModified": 1793650223,
-        "narHash": "sha256-W9m/BSvRn1YHXhu+9QRXBUPUG6HZMN9aQB/zB4ezKyY=",
-        "owner": "nixos",
-        "repo": "nixpkgs",
-        "rev": "f2b3da7a7cc7bd023e9bcef69e9f9f6c64067d17",
-        "type": "github"
+        "narHash": "sha256-dRMuplhKoZREBI4zMzhmeymRtQxTdcgoON9Pjh6DSCc=",
+        "type": "file",
+        "url": "https://github.com/nixos/nixpkgs/pull/582393.diff"
       },
       "original": {
-        "owner": "nixos",
-        "ref": "refs/pull/582393/head",
-        "repo": "nixpkgs",
-        "type": "github"
+        "type": "file",
+        "url": "https://github.com/nixos/nixpkgs/pull/582393.diff"
       }
     },
-    "nixpkgs-hytale": {
+    "nixpkgs-patch-hytale": {
+      "flake": false,
       "locked": {
-        "lastModified": 1774777666,
-        "narHash": "sha256-okktIgnA37f0K4gOgzAikT1H62y8i6FV/GO1eyRCFJI=",
-        "owner": "nixos",
-        "repo": "nixpkgs",
-        "rev": "295d057a91b95e48aa85d90d4e8d8312b3e2785b",
-        "type": "github"
+        "narHash": "sha256-Dl9vbG0d/t46h3GAdGg4v0JGQSFk7Rc440ZrYA3PFmQ=",
+        "type": "file",
+        "url": "https://github.com/nixos/nixpkgs/pull/479368.diff"
       },
       "original": {
-        "owner": "nixos",
-        "ref": "refs/pull/479368/head",
-        "repo": "nixpkgs",
-        "type": "github"
+        "type": "file",
+        "url": "https://github.com/nixos/nixpkgs/pull/479368.diff"
       }
     },
-    "nixpkgs-nuvio": {
+    "nixpkgs-patch-nuvio": {
+      "flake": false,
       "locked": {
-        "lastModified": 1798149086,
-        "narHash": "sha256-AD+3eoj/3tlelo2tSNvyBcYt2fu33URXK4I0DW8c4fU=",
-        "owner": "getpsyched",
-        "repo": "nixpkgs",
-        "rev": "06641d54dd2393fd92f4d83c29aec0e804cf8618",
-        "type": "github"
+        "narHash": "sha256-w25TRqkkVpIaULyUyBguNb+0tyQsnSVTzA05yYWCYGA=",
+        "type": "file",
+        "url": "https://github.com/nixos/nixpkgs/compare/master...getpsyched:nuvio-desktop.diff"
       },
       "original": {
-        "owner": "getpsyched",
-        "ref": "nuvio-desktop",
-        "repo": "nixpkgs",
-        "type": "github"
+        "type": "file",
+        "url": "https://github.com/nixos/nixpkgs/compare/master...getpsyched:nuvio-desktop.diff"
       }
     },
     "root": {
@@ -198,9 +186,9 @@
         "nib": "nib",
         "nixos-hardware": "nixos-hardware",
         "nixpkgs": "nixpkgs",
-        "nixpkgs-citrix": "nixpkgs-citrix",
-        "nixpkgs-hytale": "nixpkgs-hytale",
-        "nixpkgs-nuvio": "nixpkgs-nuvio"
+        "nixpkgs-patch-citrix": "nixpkgs-patch-citrix",
+        "nixpkgs-patch-hytale": "nixpkgs-patch-hytale",
+        "nixpkgs-patch-nuvio": "nixpkgs-patch-nuvio"
       }
     },
     "rust-analyzer-src": {

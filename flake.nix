@@ -1,9 +1,18 @@
 {
   inputs = {
     nixpkgs.url = "https://channels.nixos.org/nixos-unstable/nixexprs.tar.zst";
-    nixpkgs-citrix.url = "github:nixos/nixpkgs/refs/pull/582393/head";
-    nixpkgs-hytale.url = "github:nixos/nixpkgs/refs/pull/479368/head";
-    nixpkgs-nuvio.url = "github:getpsyched/nixpkgs/nuvio-desktop";
+    nixpkgs-patch-citrix = {
+      url = "https://github.com/nixos/nixpkgs/pull/582393.diff";
+      flake = false;
+    };
+    nixpkgs-patch-hytale = {
+      url = "https://github.com/nixos/nixpkgs/pull/479368.diff";
+      flake = false;
+    };
+    nixpkgs-patch-nuvio = {
+      url = "https://github.com/nixos/nixpkgs/compare/master...getpsyched:nuvio-desktop.diff";
+      flake = false;
+    };
 
     hjem.follows = "hjem-rum/hjem";
     hjem-rum.url = "github:getpsyched/hjr-wrapped/queued";
