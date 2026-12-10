@@ -1,5 +1,5 @@
 {pkgs, ...}: {
-  users.users.primary.packages = with pkgs.jetbrains; [datagrip];
+  users.users.primary.packages = [pkgs.datagrip];
 
   persist.state.homeDirectories = [
     ".config/JetBrains"

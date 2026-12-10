@@ -2,8 +2,7 @@
   hjem.users.primary.rum.programs.zed = {
     enable = true;
     settings = {
-      assistant = {
-        version = "1";
+      agent = {
         provider = {
           default_model = "claude-3-5-sonnet";
           name = "anthropic";
