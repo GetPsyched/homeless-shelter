@@ -3,6 +3,7 @@
     enable = true;
     settings = {
       agent = {
+        dock = "right";
         provider = {
           default_model = "claude-3-5-sonnet";
           name = "anthropic";
@@ -11,6 +12,7 @@
       };
       # Explicitly setting this stops the auto-install of LSPs
       language_servers = [];
+      project_panel.dock = "left";
       theme = "Ayu Dark";
     };
   };
