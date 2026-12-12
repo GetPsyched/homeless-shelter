@@ -36,6 +36,7 @@
     ../../config/logseq.nix
     ../../config/networking.nix
     ../../config/nvidia.nix
+    ../../config/omniroute.nix
     ../../config/pipewire.nix
     ../../config/syncthing.nix
     ../../config/thunderbird.nix
