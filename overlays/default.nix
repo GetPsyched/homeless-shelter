@@ -13,5 +13,7 @@
         inherit (final) config;
         inherit (final.stdenv.hostPlatform) system;
       }).hytale-launcher;
+
+    nib = inputs.nib.packages.${final.stdenv.hostPlatform.system}.default;
   };
 }

@@ -25,7 +25,7 @@
         name = "nix";
         auto-format = true;
         formatter.command = lib.getExe pkgs.alejandra;
-        language-servers = ["nixd"];
+        language-servers = ["nib"];
       }
       {
         name = "typescript";
@@ -35,7 +35,10 @@
     ];
 
     languages.language-server = {
-      nixd.command = lib.getExe pkgs.nixd;
+      nib = {
+        command = lib.getExe pkgs.nib;
+        args = ["lsp"];
+      };
       typescript-language-server.command = lib.getExe pkgs.typescript-language-server;
     };
 
