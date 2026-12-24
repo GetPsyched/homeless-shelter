@@ -171,6 +171,22 @@
         "type": "github"
       }
     },
+    "nixpkgs-nuvio": {
+      "locked": {
+        "lastModified": 1798149086,
+        "narHash": "sha256-AD+3eoj/3tlelo2tSNvyBcYt2fu33URXK4I0DW8c4fU=",
+        "owner": "getpsyched",
+        "repo": "nixpkgs",
+        "rev": "06641d54dd2393fd92f4d83c29aec0e804cf8618",
+        "type": "github"
+      },
+      "original": {
+        "owner": "getpsyched",
+        "ref": "nuvio-desktop",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
     "root": {
       "inputs": {
         "hjem": [
@@ -183,7 +199,8 @@
         "nixos-hardware": "nixos-hardware",
         "nixpkgs": "nixpkgs",
         "nixpkgs-citrix": "nixpkgs-citrix",
-        "nixpkgs-hytale": "nixpkgs-hytale"
+        "nixpkgs-hytale": "nixpkgs-hytale",
+        "nixpkgs-nuvio": "nixpkgs-nuvio"
       }
     },
     "rust-analyzer-src": {

@@ -15,5 +15,11 @@
       }).hytale-launcher;
 
     nib = inputs.nib.packages.${final.stdenv.hostPlatform.system}.default;
+
+    nuvio-desktop =
+      (import inputs.nixpkgs-nuvio {
+        inherit (final) config;
+        inherit (final.stdenv.hostPlatform) system;
+      }).nuvio-desktop;
   };
 }

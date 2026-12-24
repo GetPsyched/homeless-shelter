@@ -54,6 +54,7 @@
     jq
     libreoffice
     mgitstatus
+    nuvio-desktop
     pavucontrol
     peek
     ripgrep
