@@ -12,6 +12,7 @@
     ../../config/beeper.nix
     ../../config/bluetooth.nix
     ../../config/charachorder.nix
+    ../../config/claude.nix
     ../../config/core.nix
     ../../config/dconf.nix
     ../../config/deshaw.nix
