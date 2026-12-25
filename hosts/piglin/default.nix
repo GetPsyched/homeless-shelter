@@ -29,6 +29,7 @@
     ../../config/kitty.nix
     ../../config/less.nix
     ../../config/locale.nix
+    ../../config/localsend.nix
     ../../config/logseq.nix
     ../../config/networking.nix
     ../../config/nvidia.nix
