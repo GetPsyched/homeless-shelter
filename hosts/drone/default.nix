@@ -1,5 +1,5 @@
 {
-  hostName,
+  config,
   inputs,
   ...
 }: {
@@ -11,8 +11,7 @@
     ../../config/core.nix
   ];
 
-  networking.hostName = hostName;
-  networking.hostId = builtins.substring 0 8 (builtins.hashString "md5" hostName);
+  networking.hostId = builtins.substring 0 8 (builtins.hashString "md5" config.networking.hostName);
 
   time.timeZone = "Asia/Kolkata";
 }
