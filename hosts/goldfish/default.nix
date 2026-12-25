@@ -1,5 +1,5 @@
 {
-  hostName,
+  config,
   lib,
   pkgs,
   ...
@@ -20,10 +20,10 @@
   ];
 
   image.modules.iso-installer = {
-    image.baseName = lib.mkForce hostName;
+    image.baseName = lib.mkForce config.networking.hostName;
     isoImage = {
-      configurationName = hostName;
-      volumeID = hostName;
+      configurationName = config.networking.hostName;
+      volumeID = config.networking.hostName;
     };
 
     environment.systemPackages = [pkgs.gparted];
