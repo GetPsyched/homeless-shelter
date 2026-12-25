@@ -62,6 +62,7 @@
     sqlitebrowser
     tree
     unzip
+    xclip
   ];
 
   services.syncthing.settings.folders = {
