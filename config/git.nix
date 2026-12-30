@@ -43,14 +43,21 @@
         dl = "log -p --ext-diff";
         ds = "show --ext-diff";
       };
+      branch.sort = "-committerdate";
       core.fsmonitor = true;
       core.untrackedCache = true;
       core.whitespace = "trailing-space,space-before-tab";
+      diff.algorithm = "histogram";
+      diff.colorMoved = "default";
+      help.autocorrect = true;
       init.defaultBranch = "master";
-      merge.conflictstyle = "diff3";
+      init.defaultObjectFormat = "sha256"; # remove with Git v3
+      merge.conflictstyle = "zdiff3";
       pull.rebase = true;
       push.autoSetupRemote = true;
+      rebase.autoSquash = true;
       rebase.autoStash = true;
+      rebase.updateRefs = true;
     };
   };
 }
