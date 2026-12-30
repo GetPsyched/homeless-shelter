@@ -93,11 +93,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798115957,
-        "narHash": "sha256-I30sq5kLd+m2/+Ai3bbMkZ3kpd0YnsotUKWfjPetBO8=",
+        "lastModified": 1798569778,
+        "narHash": "sha256-DGjKdBecDTS30nb7tbRZsNtIOZSAi0E75ICd7hSbJvk=",
         "owner": "manic-systems",
         "repo": "nib",
-        "rev": "492fc86e35b97e56ec315d0438cad57347887490",
+        "rev": "40ff5aa02bc99da986bdfddbb3b9435e524523cf",
         "type": "github"
       },
       "original": {
@@ -113,11 +113,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796906369,
-        "narHash": "sha256-vEeIESsXzY8A7cbv5ZdZ47ManqEcfrxcX6qUUvoxqQU=",
+        "lastModified": 1798530607,
+        "narHash": "sha256-NdaCwYweILoRB5oQ0moIzKQt8jEG8iz5RITKekndzqk=",
         "owner": "nixos",
         "repo": "nixos-hardware",
-        "rev": "0837393fc236f9decb96b58db40e637cef852410",
+        "rev": "d53962be76d4a0852b24401eb6c65904cfb3b7fb",
         "type": "github"
       },
       "original": {
@@ -128,11 +128,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1796541329,
-        "narHash": "sha256-JrxHJS0a3/yfWFvNxtZHtzHxy4xkAbDoJtRHNwe8sEE=",
-        "rev": "f13cc2263db2091fb4650f8029eb334455cbde33",
+        "lastModified": 1798465808,
+        "narHash": "sha256-R8a1KR9nCLLKNBob20JM3KihzL5r6rT0UgBOqxfIKhw=",
+        "rev": "c4761e97a7a1219b83355ea42658cecc5f6d9b40",
         "type": "tarball",
-        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1137158.f13cc2263db2/nixexprs.tar.zst"
+        "url": "https://releases.nixos.org/nixos/unstable/nixos-27.05pre1153835.c4761e97a7a1/nixexprs.tar.zst"
       },
       "original": {
         "type": "tarball",
@@ -173,11 +173,11 @@
     },
     "nixpkgs-nuvio": {
       "locked": {
-        "lastModified": 1798149086,
-        "narHash": "sha256-AD+3eoj/3tlelo2tSNvyBcYt2fu33URXK4I0DW8c4fU=",
+        "lastModified": 1798153237,
+        "narHash": "sha256-HhKylUfZulh0ALS/YIE4V/jqJS5VWFHxDx5uUU5+W1k=",
         "owner": "getpsyched",
         "repo": "nixpkgs",
-        "rev": "06641d54dd2393fd92f4d83c29aec0e804cf8618",
+        "rev": "b324cb3e95bdabf1c9114a6d46302ee5cef5e87c",
         "type": "github"
       },
       "original": {
