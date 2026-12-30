@@ -97,6 +97,12 @@
     };
   };
 
+  services.logind.settings.Login = {
+    HandleLidSwitch = "ignore";
+    HandleLidSwitchDocked = "ignore";
+    HandleLidSwitchExternalPower = "ignore";
+  };
+
   persist.enable = true;
   persist.data.homeDirectories = [
     "backgrounds"
